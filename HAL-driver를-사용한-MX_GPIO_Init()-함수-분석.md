@@ -1,3 +1,4 @@
+```
 static void MX_GPIO_Init(void)
 {
   GPIO_InitTypeDef GPIO_InitStruct = {0}; //HAL이 정의해둔 구조체 타입. Pin, Mode, Pull, Speed 등 설정을 구조체로 묶어서 정
@@ -54,3 +55,4 @@ static void MX_GPIO_Init(void)
 
   /* USER CODE END MX_GPIO_Init_2 */
 }
+```
